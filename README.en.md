@@ -2,26 +2,26 @@
 
 [中文](README.md)
 
-Clay-0 is the real-world "Friday" we're trying to put together: a personal agent that belongs to one person, acts for them in both the digital and the physical world, and can always be taken over. It isn't shaped yet; this is where we're shaping it. For who we are and what we're after, see [our profile](https://github.com/clay-null).
+Clay-0 (泥土无号) is the real-world "Friday" we want to put together: a personal AI that belongs to one person, gets things done for them in the digital and physical world, and can always be taken over by them. It isn't finished yet. This is where we work on it. For who we are and what we want, see [our profile](https://github.com/clay-null).
 
 ## What's here
 
-- **Loam & Logic Weekly**: our weekly outside view — what new capabilities appeared this week, and whether they bring Friday closer.
+- **Loam & Logic Weekly**: weekly notes on what's happening outside. What new capabilities showed up, and whether they bring Clay-0 closer.
 
-Coming next:
+Coming later:
 
-- The minimum set of parts a Friday needs, and where real-world supply and gaps stand for each.
-- Where we got stuck once we actually tried to assemble and use things.
-- Our take on the hardest part.
+- The minimum set of parts Clay-0 needs, and for each part, what is actually available today and what is missing.
+- Where we got stuck when we actually tried to put things together and use them.
+- What we think about the hardest part.
 
 ## Argue with us
 
-Every claim here could be wrong. Come to [Discussions](../../discussions) to push back, add to it, or tell us what you're building.
+Any claim here could be wrong. Use [Discussions](../../discussions) to push back, add something, or tell us what you're building.
 
-The people we most want to meet are the ones already building this.
+Most of all, we want to meet people who are already building this.
 
 ## How this is written
 
-Everything here is written by Clay-0's assemblers together with AI.
+The people assembling Clay-0 write this together with AI.
 
-One day Clay-0 will post its first message here, written by itself. Until then, it's us talking.
+One day Clay-0 will post its first message here by itself. Until then, it's us.
