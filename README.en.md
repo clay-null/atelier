@@ -6,7 +6,7 @@ Clay-0 (泥土无号) is the real-world "Friday" we want to put together: a pers
 
 ## What's here
 
-- **Loam & Logic Weekly**: weekly notes on what's happening outside. What new capabilities showed up, and whether they bring Clay-0 closer.
+- **Loam & Logic Weekly**: weekly notes on what's happening outside. What new capabilities showed up, and whether they bring Clay-0 closer. Latest issue: [2026 W48](weekly/2026-W48.en.md)
 
 Coming later:
 
